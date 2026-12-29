@@ -98,7 +98,7 @@ Enterprise workflow automation company. Offers process automation (including Edg
 Verified on [Credly](https://www.credly.com/users/sri-yanto-qodarbaskoro/badges):
 
 <p>
-  <a href="https://www.credly.com/badges/c9d50d95-9d3a-4f9f-8dbb-e59a2e94253f"><img src="https://images.credly.com/size/110x110/images/d9ab365d-7897-4973-a764-8acf6c277570/Coursera_20IBM_20Data_20Analyst_20Prof_20Cert_20V3.png" alt="IBM Data Analyst Professional Certificate (V3)" width="110" height="110" /></a>
+  <a href="https://www.credly.com/badges/c9d50d95-9d3a-4f9f-8dbb-e59a2e94253f"><img src="assets/badge-ibm-data-analyst-v3.png" alt="IBM Data Analyst Professional Certificate (V3)" width="110" height="110" /></a>
   <a href="https://www.credly.com/badges/c2e8f064-4c7f-4cac-a6be-acbd59cb3c05"><img src="https://images.credly.com/size/110x110/images/cf50a8a1-22fb-4e81-8103-d894046ff410/image.png" alt="Data Analyst Career Guide and Interview Preparation" width="110" height="110" /></a>
   <a href="https://www.credly.com/badges/50f9eccc-e110-4479-91dc-f3ef599d2528"><img src="https://images.credly.com/size/110x110/images/f02ecb21-5237-4974-b259-0a8f74675c59/Data_Analyst_Capstone.png" alt="Data Analyst Capstone Project" width="110" height="110" /></a>
   <a href="https://www.credly.com/badges/6e3008f1-5a1d-4690-af2a-3d3da133cb8a"><img src="https://images.credly.com/size/110x110/images/8a8e33de-e50b-4a5f-80de-faf8ab3ac1c5/image.png" alt="Generative AI Essentials for Data Analytics" width="110" height="110" /></a>
